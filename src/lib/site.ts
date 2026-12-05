@@ -11,8 +11,8 @@ export const FORM_ENDPOINT = process.env.NEXT_PUBLIC_FORM_ENDPOINT ?? "";
 
 // Profile links shown in the footer. Replace the "#" with the real URLs.
 export const SOCIAL = {
-  linkedin: "#",
-  substack: "#",
+  linkedin: "https://www.linkedin.com/in/nisanal%C4%B1c%C4%B1/",
+  substack: "https://nisanalici.substack.com",
 };
 
 export const NAV_LINKS = [

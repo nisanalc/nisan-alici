@@ -33,10 +33,12 @@ export default function ShareButtons({
   url,
   title,
   layout = "row",
+  size = "md",
 }: {
   url: string;
   title: string;
   layout?: "row" | "column";
+  size?: "sm" | "md";
 }) {
   const [copied, setCopied] = useState(false);
   const u = encodeURIComponent(url);
@@ -51,10 +53,11 @@ export default function ShareButtons({
   ];
 
   const btn =
-    "grid h-11 w-11 place-items-center rounded-full border border-ink/15 bg-paper/70 text-ink/80 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:border-green hover:bg-green hover:text-paper";
+    (size === "sm" ? "h-9 w-9 " : "h-11 w-11 ") +
+    "grid place-items-center rounded-full border border-ink/15 bg-paper/70 text-ink/80 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:border-green hover:bg-green hover:text-paper";
 
   return (
-    <div className={`flex items-center gap-2.5 ${layout === "column" ? "flex-col" : "flex-wrap"}`}>
+    <div className={`flex items-center ${size === "sm" ? "gap-2" : "gap-2.5"} ${layout === "column" ? "flex-col" : "flex-wrap"}`}>
       {links.map((l) => (
         <a
           key={l.name}
