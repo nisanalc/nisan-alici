@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import { CALENDLY, FORM_ENDPOINT } from "@/lib/site";
+import { CALENDLY, EMAIL, FORM_ENDPOINT } from "@/lib/site";
 import { MaskHeading, Reveal } from "./Reveal";
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -22,17 +22,17 @@ export default function Contact() {
     setErrors(errs);
     if (Object.keys(errs).length) return;
 
-    if (!FORM_ENDPOINT) {
-      setStatus("error");
-      return;
-    }
     setStatus("sending");
     try {
-      const res = await fetch(FORM_ENDPOINT, {
-        method: "POST",
-        headers: { Accept: "application/json" },
-        body: data,
-      });
+      // Default: Netlify Forms (see public/__forms.html). A custom endpoint
+      // such as Formspree can be set with NEXT_PUBLIC_FORM_ENDPOINT instead.
+      const res = FORM_ENDPOINT
+        ? await fetch(FORM_ENDPOINT, { method: "POST", headers: { Accept: "application/json" }, body: data })
+        : await fetch("/__forms.html", {
+            method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: new URLSearchParams({ "form-name": "contact", ...Object.fromEntries(data) } as Record<string, string>).toString(),
+          });
       if (!res.ok) throw new Error();
       setStatus("sent");
       form.reset();
@@ -63,6 +63,12 @@ export default function Contact() {
             <a href={CALENDLY} target="_blank" rel="noopener" className="btn btn-red mt-9">
               Schedule a free call <span className="arrow">→</span>
             </a>
+            <p className="mt-8 text-[15px] text-ink/70">
+              Or email me at{" "}
+              <a href={`mailto:${EMAIL}`} className="u-link text-ink">
+                {EMAIL}
+              </a>
+            </p>
           </Reveal>
         </div>
 
@@ -92,6 +98,11 @@ export default function Contact() {
                   exit={{ opacity: 0, y: -10 }}
                   className="grid gap-8"
                 >
+                  <p className="hidden" aria-hidden>
+                    <label>
+                      Leave this empty: <input name="bot-field" tabIndex={-1} autoComplete="off" />
+                    </label>
+                  </p>
                   <div className="grid gap-8 md:grid-cols-2">
                     <div className="relative">
                       <input id="name" name="name" placeholder="Name" autoComplete="name" className={field} aria-invalid={!!errors.name} aria-describedby={errors.name ? "name-err" : undefined} />
@@ -116,10 +127,11 @@ export default function Contact() {
                   {status === "error" && (
                     <p className="rounded-xl bg-red/10 px-4 py-3 text-[14px] text-red-deep" role="alert">
                       Sorry, your message couldn&rsquo;t be sent just now. Please try again, or{" "}
-                      <a href={CALENDLY} target="_blank" rel="noopener" className="underline">
-                        book a call
-                      </a>{" "}
-                      instead.
+                      email me at{" "}
+                      <a href={`mailto:${EMAIL}`} className="underline">
+                        {EMAIL}
+                      </a>
+                      .
                     </p>
                   )}
 

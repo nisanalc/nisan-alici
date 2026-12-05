@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head><meta name="robots" content="noindex" /></head>
+  <body>
+    <!-- Netlify Forms detects this static form at deploy time.
+         The real form is in src/components/Contact.tsx and posts here. -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <input name="source" />
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>

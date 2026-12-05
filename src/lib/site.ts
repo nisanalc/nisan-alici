@@ -3,7 +3,7 @@ export const SITE_URL = "https://nisanalici.com";
 export const CALENDLY = "https://calendly.com/nisanalici";
 
 // Contact email shown in the footer. Leave empty to hide it.
-export const EMAIL = "";
+export const EMAIL = "nisanalicicoaching@gmail.com";
 
 // Form submissions: set NEXT_PUBLIC_FORM_ENDPOINT (e.g. a Formspree endpoint
 // such as https://formspree.io/f/xxxxxx) in .env.local / hosting env.
