@@ -19,9 +19,13 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
 
     // anchor links go through lenis
     const onClick = (e: MouseEvent) => {
-      const a = (e.target as HTMLElement).closest('a[href^="#"]') as HTMLAnchorElement | null;
+      const a = (e.target as HTMLElement).closest('a[href^="#"], a[href^="/#"]') as HTMLAnchorElement | null;
       if (!a) return;
-      const id = a.getAttribute("href")!;
+      let id = a.getAttribute("href")!;
+      if (id.startsWith("/")) {
+        if (location.pathname !== "/") return; // let the browser go to the home page
+        id = id.slice(1);
+      }
       if (id.length < 2) return;
       const el = document.querySelector(id);
       if (!el) return;

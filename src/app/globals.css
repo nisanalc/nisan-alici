@@ -229,3 +229,71 @@ body::after {
   );
   background-position: 0 0.55rem;
 }
+
+/* blog article typography */
+.prose-nisan {
+  font-size: 19px;
+  line-height: 1.8;
+  color: color-mix(in srgb, var(--ink) 88%, transparent);
+}
+.prose-nisan > * + * {
+  margin-top: 1.4em;
+}
+.prose-nisan > p:first-child::first-letter {
+  font-family: var(--font-fraunces), Georgia, serif;
+  float: left;
+  font-size: 4.4em;
+  line-height: 0.82;
+  padding: 0.08em 0.12em 0 0;
+  color: var(--red);
+}
+.prose-nisan h2 {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-weight: 350;
+  font-size: clamp(28px, 2.6vw, 36px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-top: 2.2em;
+}
+.prose-nisan h3 {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-size: 24px;
+  color: var(--ink);
+  margin-top: 1.8em;
+}
+.prose-nisan a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--amber);
+}
+.prose-nisan ul,
+.prose-nisan ol {
+  padding-left: 1.3em;
+}
+.prose-nisan ul {
+  list-style: disc;
+}
+.prose-nisan ol {
+  list-style: decimal;
+}
+.prose-nisan li + li {
+  margin-top: 0.5em;
+}
+.prose-nisan li::marker {
+  color: var(--red);
+}
+.prose-nisan blockquote {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-style: italic;
+  font-size: 1.35em;
+  line-height: 1.45;
+  color: var(--green);
+  border-left: 3px solid var(--amber);
+  padding: 0.2em 0 0.2em 1.1em;
+  margin-block: 1.8em;
+}
+.prose-nisan img {
+  border-radius: 20px;
+}

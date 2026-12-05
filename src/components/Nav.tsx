@@ -1,15 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "motion/react";
-import { CALENDLY } from "@/lib/site";
+import { CALENDLY, NAV_LINKS as links } from "@/lib/site";
 
-const links = [
-  { href: "#story", label: "My story" },
-  { href: "#work", label: "How we work" },
-  { href: "#about", label: "About" },
-  { href: "#contact", label: "Contact" },
-];
+// Hash links stay plain <a> so the smooth-scroll handler can take them;
+// page links use <Link> for client-side navigation.
+function NavLink({ href, ...rest }: React.ComponentProps<"a"> & { href: string }) {
+  return href.startsWith("/#") ? <a href={href} {...rest} /> : <Link href={href} {...rest} />;
+}
 
 export default function Nav() {
   const [hidden, setHidden] = useState(false);
@@ -45,22 +45,22 @@ export default function Nav() {
         }`}
       >
         <div className="wrap flex h-[76px] items-center justify-between">
-          <a href="#top" className="group flex items-baseline gap-2" aria-label="Dr Nisan Alıcı, home">
+          <Link href="/" className="group flex items-baseline gap-2" aria-label="Dr Nisan Alıcı, home">
             <span className="serif text-[22px] leading-none tracking-tight">Nisan Alıcı</span>
             <span className="serif-i text-[15px] text-red transition-transform duration-500 group-hover:-rotate-6">
               PhD
             </span>
-          </a>
+          </Link>
 
-          <nav className="hidden items-center gap-9 md:flex" aria-label="Main">
-            {links.map((l) => (
-              <a key={l.href} href={l.href} className="u-link text-[15px] text-ink/80 hover:text-ink">
-                {l.label}
-              </a>
-            ))}
-          </nav>
 
           <div className="flex items-center gap-3">
+            <nav className="mr-5 hidden items-center gap-8 lg:flex" aria-label="Main">
+              {links.map((l) => (
+                <NavLink key={l.href} href={l.href} className="u-link text-[15px] text-ink/80 hover:text-ink">
+                  {l.label}
+                </NavLink>
+              ))}
+            </nav>
             <a
               href={CALENDLY}
               target="_blank"
@@ -74,7 +74,7 @@ export default function Nav() {
               onClick={() => setOpen((o) => !o)}
               aria-expanded={open}
               aria-label={open ? "Close menu" : "Open menu"}
-              className="relative grid h-11 w-11 place-items-center rounded-full border border-ink/20 md:hidden"
+              className="relative grid h-11 w-11 place-items-center rounded-full border border-ink/20 lg:hidden"
             >
               <span
                 className={`absolute h-px w-5 bg-ink transition-transform duration-300 ${
@@ -98,7 +98,7 @@ export default function Nav() {
             animate={{ clipPath: "inset(0 0 0% 0)" }}
             exit={{ clipPath: "inset(0 0 100% 0)" }}
             transition={{ duration: 0.6, ease: [0.7, 0, 0.2, 1] }}
-            className="fixed inset-0 z-40 flex flex-col bg-paper pt-[96px] md:hidden"
+            className="fixed inset-0 z-40 flex flex-col bg-paper pt-[96px] lg:hidden"
           >
             <nav className="wrap flex flex-col gap-2" aria-label="Mobile">
               {links.map((l, i) => (
