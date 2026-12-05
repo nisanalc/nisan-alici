@@ -1,4 +1,4 @@
-import { CALENDLY, EMAIL, NAV_LINKS, SOCIAL } from "@/lib/site";
+import { BOOK_PATH, EMAIL, NAV_LINKS, SOCIAL } from "@/lib/site";
 
 function LinkedInIcon() {
   return (
@@ -31,7 +31,7 @@ export default function Footer() {
               Your work matters.{" "}
               <span className="serif-i text-sand">You don&rsquo;t have to figure it out alone.</span>
             </p>
-            <a href={CALENDLY} target="_blank" rel="noopener" className="btn btn-light mt-8">
+            <a href={BOOK_PATH} className="btn btn-light mt-8">
               Book a free call <span className="arrow">→</span>
             </a>
           </div>

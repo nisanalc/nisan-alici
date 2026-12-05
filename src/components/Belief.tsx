@@ -5,7 +5,7 @@ import { useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { CALENDLY } from "@/lib/site";
+import { BOOK_PATH } from "@/lib/site";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -64,7 +64,7 @@ export default function Belief() {
               have, and find a way forward that feels manageable, meaningful, and joyful. I can help you
               recognise it, use it, and move towards success that feels truly your own.
             </p>
-            <a href={CALENDLY} target="_blank" rel="noopener" className="btn btn-light shrink-0 self-start md:self-auto">
+            <a href={BOOK_PATH} className="btn btn-light shrink-0 self-start md:self-auto">
               Schedule a call <span className="arrow">→</span>
             </a>
           </div>

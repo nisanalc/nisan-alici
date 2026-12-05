@@ -5,7 +5,7 @@ import { useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { CALENDLY } from "@/lib/site";
+import { BOOK_PATH } from "@/lib/site";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -92,7 +92,7 @@ export default function Steps() {
                 applying for funding, preparing to publish, or presenting your work — you don&rsquo;t have to
                 navigate it alone.
               </p>
-              <a href={CALENDLY} target="_blank" rel="noopener" className="btn btn-light mt-8">
+              <a href={BOOK_PATH} className="btn btn-light mt-8">
                 Start with a free call <span className="arrow">→</span>
               </a>
             </div>

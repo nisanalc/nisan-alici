@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import { CALENDLY, EMAIL, FORM_ENDPOINT } from "@/lib/site";
+import { BOOK_PATH, EMAIL, FORM_ENDPOINT } from "@/lib/site";
 import { MaskHeading, Reveal } from "./Reveal";
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -60,7 +60,7 @@ export default function Contact() {
             call straight away.
           </Reveal>
           <Reveal delay={0.1}>
-            <a href={CALENDLY} target="_blank" rel="noopener" className="btn btn-red mt-9">
+            <a href={BOOK_PATH} className="btn btn-red mt-9">
               Schedule a free call <span className="arrow">→</span>
             </a>
             <p className="mt-8 text-[15px] text-ink/70">

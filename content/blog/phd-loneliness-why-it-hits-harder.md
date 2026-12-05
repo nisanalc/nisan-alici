@@ -47,7 +47,7 @@ The fourth piece of advice is this: your work will not be perfect. It might be y
 
 ### You don’t have to do your PhD alone
 
-A PhD may be a lonely road, but it doesn’t have to be one you walk alone. Build your circle, reach out, show up, and give yourself permission to be imperfect. If you are an international researcher who feels isolated or overwhelmed right now, I would love to hear from you. You can [email me](mailto:nisanalicicoaching@gmail.com) or book a free [discovery call](https://calendly.com/nisanalici) and we can work out together what would help most.
+A PhD may be a lonely road, but it doesn’t have to be one you walk alone. Build your circle, reach out, show up, and give yourself permission to be imperfect. If you are an international researcher who feels isolated or overwhelmed right now, I would love to hear from you. You can [email me](mailto:nisanalicicoaching@gmail.com) or book a free [discovery call](/book) and we can work out together what would help most.
 
 *This post was first published on [my Substack](https://nisanalici.substack.com/p/phd-loneliness-why-it-hits-harder). It is the first post in a newsletter for international graduate students and early-career researchers. I’ll be sharing honest, practical posts about academic life abroad. If that sounds useful, [subscribe on Substack](https://nisanalici.substack.com), and tell me what you’d like me to write about next.*
 

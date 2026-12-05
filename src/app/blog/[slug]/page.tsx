@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ShareButtons from "@/components/ShareButtons";
-import { CALENDLY, SITE_URL, SOCIAL } from "@/lib/site";
+import { BOOK_PATH, SITE_URL, SOCIAL } from "@/lib/site";
 import { formatDate, getPost, getPosts, renderMarkdown } from "@/lib/blog";
 
 // Every post is prerendered at build time, so a blocking navigation is fine.
@@ -111,7 +111,7 @@ export default async function PostPage(props: PageProps<"/blog/[slug]">) {
                   Subscribe on Substack
                 </a>
               )}
-              <a href={CALENDLY} target="_blank" rel="noopener" className="btn btn-ghost">
+              <a href={BOOK_PATH} className="btn btn-ghost">
                 Book a free call <span className="arrow">→</span>
               </a>
             </div>

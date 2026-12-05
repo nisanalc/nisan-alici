@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
-import { CALENDLY } from "@/lib/site";
+import { BOOK_PATH } from "@/lib/site";
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
@@ -70,7 +70,7 @@ export default function Hero() {
               cultures and borders.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <a href={CALENDLY} target="_blank" rel="noopener" className="btn btn-red">
+              <a href={BOOK_PATH} className="btn btn-red">
                 Schedule a free call <span className="arrow">→</span>
               </a>
               <a href="#contact" className="btn btn-ghost">
@@ -107,9 +107,7 @@ export default function Hero() {
 
           {/* rotating badge */}
           <motion.a
-            href={CALENDLY}
-            target="_blank"
-            rel="noopener"
+            href={BOOK_PATH}
             aria-label="Book a free discovery call"
             initial={{ scale: 0, rotate: -90 }}
             animate={{ scale: 1, rotate: 0 }}

@@ -1,6 +1,14 @@
 export const SITE_URL = "https://nisanalici.com";
 
-export const CALENDLY = "https://calendly.com/nisanalici";
+// ---- Booking -------------------------------------------------------------
+// Every "Book a free call" button on the site goes to /book.
+// To switch from Calendly to Google Calendar, paste the appointment schedule's
+// booking page link here (Google Calendar → the schedule → Share → "Booking page link",
+// e.g. https://calendar.app.google/xxxx or https://calendar.google.com/calendar/appointments/schedules/xxxx).
+// While empty, /book shows a short "request a call" form instead (Netlify Forms).
+export const GOOGLE_BOOKING_URL = "";
+
+export const BOOK_PATH = "/book";
 
 // Contact email shown in the footer. Leave empty to hide it.
 export const EMAIL = "nisanalicicoaching@gmail.com";

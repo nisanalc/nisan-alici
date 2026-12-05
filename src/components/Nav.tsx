@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "motion/react";
-import { CALENDLY, NAV_LINKS as links } from "@/lib/site";
+import { BOOK_PATH, NAV_LINKS as links } from "@/lib/site";
 
 // Hash links stay plain <a> so the smooth-scroll handler can take them;
 // page links use <Link> for client-side navigation.
@@ -62,9 +62,7 @@ export default function Nav() {
               ))}
             </nav>
             <a
-              href={CALENDLY}
-              target="_blank"
-              rel="noopener"
+              href={BOOK_PATH}
               className="btn btn-red hidden !h-11 !px-5 !text-[14px] sm:inline-flex"
             >
               Book a free call
@@ -116,7 +114,7 @@ export default function Nav() {
               ))}
             </nav>
             <div className="wrap mt-auto pb-10">
-              <a href={CALENDLY} target="_blank" rel="noopener" className="btn btn-red w-full justify-center">
+              <a href={BOOK_PATH} className="btn btn-red w-full justify-center">
                 Book a free call
               </a>
             </div>
