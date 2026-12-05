@@ -6,6 +6,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { BOOK_PATH } from "@/lib/site";
+import SwipeRow from "./SwipeRow";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -78,7 +79,7 @@ export default function Steps() {
   return (
     <section ref={root} id="work" className="relative bg-green text-paper">
       <div className="s-pin relative overflow-hidden py-[clamp(88px,10vw,120px)] lg:flex lg:h-[100svh] lg:flex-col lg:justify-center lg:py-0">
-        <div className="s-track flex flex-col gap-14 px-[clamp(20px,4vw,56px)] lg:w-max lg:flex-row lg:items-stretch lg:gap-8 lg:pl-[max(clamp(20px,4vw,56px),calc((100vw-1360px)/2+56px))] lg:pr-[10vw]">
+        <div className="s-track flex flex-col gap-10 lg:gap-14 px-[clamp(20px,4vw,56px)] lg:w-max lg:flex-row lg:items-stretch lg:gap-8 lg:pl-[max(clamp(20px,4vw,56px),calc((100vw-1360px)/2+56px))] lg:pr-[10vw]">
           <div className="flex shrink-0 flex-col justify-between lg:w-[min(38vw,520px)] lg:py-6">
             <div>
               <p className="eyebrow mb-8 text-sand/70">Here&rsquo;s how we can work together</p>
@@ -98,6 +99,7 @@ export default function Steps() {
             </div>
           </div>
 
+          <SwipeRow contents tone="light" label="Three steps" className="lg:contents">
           {steps.map((s) => (
             <article
               key={s.n}
@@ -119,6 +121,7 @@ export default function Steps() {
               </div>
             </article>
           ))}
+          </SwipeRow>
         </div>
 
         <div className="wrap mt-10 hidden lg:block">

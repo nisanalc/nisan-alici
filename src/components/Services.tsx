@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
 import { MaskHeading, Reveal } from "./Reveal";
+import SwipeRow from "./SwipeRow";
 
 type Service = { title: string; desc: string; note: string; ticks: [string, string] };
 
@@ -169,7 +170,7 @@ export default function Services() {
           />
         </div>
 
-        <div className="mt-16 grid gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-12 lg:gap-16">
           <div className="hidden lg:col-span-5 lg:block">
             <div className="sticky top-28">
               <Reveal>
@@ -178,11 +179,11 @@ export default function Services() {
             </div>
           </div>
 
-          <ol className="flex flex-col gap-6 lg:col-span-7 lg:gap-8 lg:py-[8svh]">
+          <SwipeRow as="ol" contents label="Areas I coach in" className="flex flex-col gap-6 lg:col-span-7 lg:gap-8 lg:py-[8svh]">
             {services.map((s, i) => (
               <Card key={s.title} s={s} i={i} active={active === i} onActive={setActive} />
             ))}
-          </ol>
+          </SwipeRow>
         </div>
       </div>
     </section>

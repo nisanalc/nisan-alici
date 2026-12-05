@@ -6,6 +6,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { MaskHeading, Reveal, ImageReveal } from "./Reveal";
+import MobileMore from "./MobileMore";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -70,23 +71,24 @@ export default function Story() {
               </>,
             ]}
           />
-          <div className="mt-10 max-w-[540px] space-y-6 text-[18px] leading-[1.7] text-paper/80">
-            <Reveal as="p">
-              I&rsquo;ve moved countries several times to pursue my passion for research, and I know how
-              overwhelming academic work can feel — especially when you&rsquo;re navigating unfamiliar
-              expectations, a new environment, or a task that seems far bigger than you know how to tackle.
-            </Reveal>
+          <MobileMore tone="light" className="mt-10 flex max-w-[540px] flex-col gap-6 text-[18px] leading-[1.7] text-paper/80" more={<>
             <Reveal as="p" delay={0.05}>
               I&rsquo;ve also learned how much the right support can change things. Throughout my academic
               career, I&rsquo;ve worked across research, teaching, and international fieldwork, and I&rsquo;ve
               supported students and colleagues as they developed their scholarship, pursued career
               opportunities, and shared their work.
             </Reveal>
-          </div>
+          </>}>
+            <Reveal as="p">
+              I&rsquo;ve moved countries several times to pursue my passion for research, and I know how
+              overwhelming academic work can feel — especially when you&rsquo;re navigating unfamiliar
+              expectations, a new environment, or a task that seems far bigger than you know how to tackle.
+            </Reveal>
+          </MobileMore>
         </div>
 
         <div className="relative lg:col-span-5 lg:col-start-8">
-          <ImageReveal className="aspect-[9/14] w-full max-w-[440px] rounded-[22px] lg:ml-auto">
+          <ImageReveal className="aspect-[4/5] w-full max-w-[440px] lg:aspect-[9/14] rounded-[22px] lg:ml-auto">
             <Image
               src="/img/writing.jpg"
               alt="Nisan writing in a notebook at a café table with a cup of coffee"
@@ -110,17 +112,13 @@ export default function Story() {
       {/* journey line */}
       <div className="route-wrap wrap mt-[clamp(80px,10vw,150px)]">
         <p className="eyebrow mb-6 text-sand/70">Homes along the way</p>
-        <ol className="relative ml-2 border-l border-red/70 md:hidden">
+        <ol className="flex flex-wrap items-center gap-x-3 gap-y-2 md:hidden">
           {stops.map((s, i) => (
-            <Reveal as="li" key={s.name} delay={i * 0.06} className="relative pb-7 pl-8 last:pb-0">
-              <span
-                className={`absolute -left-[7px] top-[9px] h-[13px] w-[13px] rounded-full ${
-                  i === stops.length - 1 ? "bg-red" : "bg-paper"
-                }`}
-              />
-              <span className={`serif text-[30px] leading-none ${i === 0 || i === stops.length - 1 ? "serif-i" : ""}`}>
+            <Reveal as="li" key={s.name} delay={i * 0.06} className="flex items-center gap-3">
+              <span className={`serif text-[24px] leading-none ${i === stops.length - 1 ? "serif-i text-sand" : ""}`}>
                 {s.name}
               </span>
+              {i < stops.length - 1 && <span className="text-red" aria-hidden>→</span>}
             </Reveal>
           ))}
         </ol>

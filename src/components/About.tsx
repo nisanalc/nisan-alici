@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import { MaskHeading, Reveal, ImageReveal } from "./Reveal";
+import MobileMore from "./MobileMore";
 
 const facts = [
   ["Lecturer in Social Sciences", "University of Derby"],
@@ -22,7 +23,7 @@ export default function About() {
     <section ref={ref} id="about" className="relative py-[clamp(96px,13vw,190px)]">
       <div className="wrap grid gap-16 lg:grid-cols-12 lg:gap-10">
         <div className="relative lg:col-span-5">
-          <ImageReveal className="aspect-[733/1072] w-full max-w-[480px] rounded-t-[999px] rounded-b-[22px]">
+          <ImageReveal className="aspect-[4/5] w-full max-w-[480px] sm:aspect-[733/1072] rounded-t-[999px] rounded-b-[22px]">
             <Image
               src="/img/graduation.jpg"
               alt="Nisan in red doctoral robes and cap, smiling in front of a painting"
@@ -59,11 +60,7 @@ export default function About() {
               </>,
             ]}
           />
-          <div className="mt-10 space-y-6 text-[18px] leading-[1.75] text-ink/80">
-            <Reveal as="p">
-              I am a London-based Lecturer in Social Sciences at the University of Derby and a Research
-              Associate at SOAS. Although I have lived outside Turkey since 2015, I still call Istanbul home.
-            </Reveal>
+          <MobileMore className="mt-10 flex flex-col gap-6 text-[18px] leading-[1.75] text-ink/80" more={<>
             <Reveal as="p">
               I hold a PhD in Transitional Justice from Ulster University in Belfast, and I am particularly
               interested in community-based approaches to justice and social transformation. In 2025 I
@@ -78,11 +75,16 @@ export default function About() {
               change things, and it is why I now coach international researchers who are finding their way in
               a new academic system.
             </Reveal>
-          </div>
+          </>}>
+            <Reveal as="p">
+              I am a London-based Lecturer in Social Sciences at the University of Derby and a Research
+              Associate at SOAS. Although I have lived outside Turkey since 2015, I still call Istanbul home.
+            </Reveal>
+          </MobileMore>
 
-          <dl className="mt-12 grid border-t border-line sm:grid-cols-2">
+          <dl className="mt-12 grid grid-cols-2 border-t border-line">
             {facts.map(([a, b], i) => (
-              <Reveal key={a} delay={i * 0.05} className="group border-b border-line py-5 sm:odd:pr-6 sm:even:pl-6 sm:even:border-l">
+              <Reveal key={a} delay={i * 0.05} className="group border-b border-line py-4 pr-3 odd:pr-4 even:border-l even:pl-4 sm:py-5 sm:odd:pr-6 sm:even:pl-6">
                 <dt className="font-medium transition-colors group-hover:text-red">{a}</dt>
                 <dd className="text-[15px] text-muted">{b}</dd>
               </Reveal>

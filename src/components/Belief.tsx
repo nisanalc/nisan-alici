@@ -17,7 +17,7 @@ export default function Belief() {
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         const tl = gsap.timeline({
-          scrollTrigger: { trigger: root.current, start: "top top", end: "+=140%", scrub: 0.8, pin: ".b-pin" },
+          scrollTrigger: { trigger: root.current, start: "top top", end: () => (window.innerWidth < 1024 ? "+=70%" : "+=140%"), scrub: 0.8, pin: ".b-pin" },
         });
         tl.fromTo(
           ".b-frame",

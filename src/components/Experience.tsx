@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { animate, useInView, motion } from "motion/react";
 import { MaskHeading, Reveal } from "./Reveal";
+import SwipeRow from "./SwipeRow";
 
 function Count({ to, prefix = "", suffix = "" }: { to: number; prefix?: string; suffix?: string }) {
   const ref = useRef<HTMLSpanElement>(null);
@@ -60,7 +61,7 @@ export default function Experience() {
           </Reveal>
         </div>
 
-        <div className="mt-16 grid gap-px overflow-hidden rounded-[22px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+        <SwipeRow bp="md" className="mt-12 grid gap-px overflow-hidden rounded-[22px] border border-line bg-line sm:grid-cols-2 md:mt-16 lg:grid-cols-4 max-md:rounded-none max-md:border-0 max-md:bg-transparent">
           {items.map((it, i) => (
             <motion.div
               key={i}
@@ -68,7 +69,7 @@ export default function Experience() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: i * 0.08 }}
-              className="group relative flex min-h-[300px] flex-col justify-between overflow-hidden bg-paper p-8 transition-colors duration-500 hover:bg-green hover:text-paper"
+              className="group relative flex min-h-[230px] flex-col max-md:rounded-[20px] max-md:border max-md:border-line md:min-h-[300px] justify-between overflow-hidden bg-paper p-8 transition-colors duration-500 hover:bg-green hover:text-paper"
             >
               <span className="serif-i text-[18px] text-red">0{i + 1}</span>
               <div>
@@ -80,7 +81,7 @@ export default function Experience() {
               <span className="absolute right-8 top-8 h-2 w-2 rounded-full bg-red transition-transform duration-500 group-hover:scale-[3]" />
             </motion.div>
           ))}
-        </div>
+        </SwipeRow>
       </div>
     </section>
   );

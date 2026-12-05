@@ -330,3 +330,72 @@ body::after {
   font-size: 0.9em;
   color: var(--muted);
 }
+
+/* mobile swipe rows (see SwipeRow.tsx) */
+@media (max-width: 1023px) {
+  .swipe-lg {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 14px !important;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin-inline: calc(-1 * clamp(20px, 4vw, 56px));
+    padding-inline: clamp(20px, 4vw, 56px);
+    scroll-padding-inline: clamp(20px, 4vw, 56px);
+    padding-bottom: 4px;
+  }
+  .swipe-lg::-webkit-scrollbar {
+    display: none;
+  }
+  .swipe-lg > * {
+    flex: 0 0 min(84%, 420px);
+    scroll-snap-align: start;
+    margin: 0 !important;
+  }
+}
+@media (min-width: 1024px) {
+  .swipe-dots-lg {
+    display: none;
+  }
+}
+@media (max-width: 767px) {
+  .swipe-md {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 14px !important;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin-inline: calc(-1 * clamp(20px, 4vw, 56px));
+    padding-inline: clamp(20px, 4vw, 56px);
+    scroll-padding-inline: clamp(20px, 4vw, 56px);
+    padding-bottom: 4px;
+  }
+  .swipe-md::-webkit-scrollbar {
+    display: none;
+  }
+  .swipe-md > * {
+    flex: 0 0 84%;
+    scroll-snap-align: start;
+    margin: 0 !important;
+  }
+}
+@media (min-width: 768px) {
+  .swipe-dots-md {
+    display: none;
+  }
+}
+/* on touch screens every card in a swipe row is visible, so no "active" dimming */
+@media (max-width: 1023px) {
+  .glass-active {
+    border-color: rgba(255, 255, 255, 0.75);
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.9) inset,
+      0 24px 60px -34px rgba(61, 52, 139, 0.45);
+  }
+}

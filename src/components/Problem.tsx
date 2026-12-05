@@ -6,6 +6,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { Reveal } from "./Reveal";
+import SwipeRow from "./SwipeRow";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -62,10 +63,10 @@ export default function Problem() {
           ))}
         </h2>
 
-        <div className="p-grid mt-[clamp(64px,9vw,140px)] grid gap-12 lg:grid-cols-12 lg:gap-10">
+        <div className="p-grid mt-[clamp(48px,9vw,140px)] grid gap-10 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-28">
-             <div className="relative aspect-[4/5] overflow-hidden rounded-[22px]">
+             <div className="relative aspect-[16/11] overflow-hidden rounded-[22px] lg:aspect-[4/5]">
               <Image
                 src="/img/library-hall.jpg"
                 alt="A quiet heritage library with wooden desks and tall shelves"
@@ -76,16 +77,16 @@ export default function Problem() {
              </div>
             </div>
           </div>
-          <div className="flex flex-col justify-center lg:col-span-6 lg:col-start-7">
-            <ol className="space-y-10">
+          <div className="flex min-w-0 flex-col justify-center lg:col-span-6 lg:col-start-7">
+            <SwipeRow as="ol" className="space-y-10">
               {paras.map((p, i) => (
-                <Reveal as="li" key={i} className="grid grid-cols-[48px_1fr] gap-4 border-t border-line pt-8">
+                <Reveal as="li" key={i} className="grid grid-cols-[48px_1fr] gap-4 border-t border-line pt-8 max-lg:grid-cols-1 max-lg:content-start max-lg:gap-3 max-lg:rounded-[20px] max-lg:border max-lg:bg-paper-2/70 max-lg:p-6">
                   <span className="serif-i text-[22px] text-red">0{i + 1}</span>
                   <p className="text-[18px] leading-[1.7] text-ink/85">{p}</p>
                 </Reveal>
               ))}
-            </ol>
-            <Reveal className="mt-14 rounded-[22px] bg-green p-8 text-paper md:p-10">
+            </SwipeRow>
+            <Reveal className="mt-10 lg:mt-14 rounded-[22px] bg-green p-8 text-paper md:p-10">
               <p className="serif text-[clamp(24px,2.4vw,32px)] font-[350] leading-[1.25]">
                 You don&rsquo;t need to figure everything out alone.{" "}
                 <span className="serif-i text-sand">

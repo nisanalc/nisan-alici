@@ -5,6 +5,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { Reveal } from "./Reveal";
+import MobileMore from "./MobileMore";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -62,7 +63,14 @@ export default function Testimonial() {
                 </span>
               ))}
             </p>
-            <div className="mt-12 grid gap-8 text-[17px] leading-[1.75] text-ink/75 md:grid-cols-2">
+            <MobileMore className="mt-10 grid gap-8 text-[17px] leading-[1.75] text-ink/75 md:mt-12 md:grid-cols-2" more={<>
+              <Reveal as="p" delay={0.08}>
+                What I particularly appreciate is the balance she maintains. She always makes her belief in me
+                clear, yet never overwhelms me. She creates a sense of trust and support. This gives me the
+                confidence to take on new challenges. I am grateful for the role she has played in my
+                professional development.
+              </Reveal>
+            </>}>
               <Reveal as="p">
                 She has an exceptional ability to motivate me in a constructive way, rather than making me feel
                 pressured. She has encouraged me to pursue opportunities that I might otherwise have
@@ -70,13 +78,7 @@ export default function Testimonial() {
                 potential. She has also taken the initiative to identify opportunities for me, providing
                 practical support in developing applications and proposals.
               </Reveal>
-              <Reveal as="p" delay={0.08}>
-                What I particularly appreciate is the balance she maintains. She always makes her belief in me
-                clear, yet never overwhelms me. She creates a sense of trust and support. This gives me the
-                confidence to take on new challenges. I am grateful for the role she has played in my
-                professional development.
-              </Reveal>
-            </div>
+            </MobileMore>
           </blockquote>
           <Reveal>
             <figcaption className="mt-12 flex items-center gap-4">
