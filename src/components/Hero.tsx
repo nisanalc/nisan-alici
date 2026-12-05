@@ -115,7 +115,7 @@ export default function Hero() {
             animate={{ scale: 1, rotate: 0 }}
             transition={{ duration: 1, ease, delay: 1.3 }}
             whileHover={{ scale: 1.08 }}
-            className="absolute -bottom-6 left-0 grid h-[132px] w-[132px] place-items-center rounded-full bg-green text-paper shadow-[0_20px_50px_-20px_rgba(34,55,44,.7)] sm:left-[4%] lg:-left-10"
+            className="absolute -bottom-6 left-0 grid h-[132px] w-[132px] place-items-center rounded-full bg-green text-paper shadow-[0_20px_50px_-20px_rgba(61,52,139,.7)] sm:left-[4%] lg:-left-10"
           >
             <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full animate-[spin_18s_linear_infinite]">
               <defs>

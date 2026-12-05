@@ -35,7 +35,7 @@ export default function About() {
           {/* book card */}
           <motion.div
             style={{ y, rotate: rot }}
-            className="absolute -bottom-10 right-0 w-[210px] rounded-[14px] bg-red p-5 text-paper shadow-[0_30px_60px_-25px_rgba(142,28,22,.8)] sm:right-[6%] lg:-right-6"
+            className="absolute -bottom-10 right-0 w-[210px] rounded-[14px] bg-red p-5 text-paper shadow-[0_30px_60px_-25px_rgba(201,74,3,.6)] sm:right-[6%] lg:-right-6"
           >
             <p className="eyebrow text-[10px] text-paper/70">Routledge · 2025</p>
             <p className="serif mt-3 text-[19px] leading-[1.15]">

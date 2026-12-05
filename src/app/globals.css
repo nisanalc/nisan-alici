@@ -1,16 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #f4ede2;
-  --paper-2: #ebe1d1;
-  --ink: #1b1813;
-  --muted: #6a6157;
-  --line: #d9cdb9;
-  --red: #b3261e;
-  --red-deep: #8e1c16;
-  --green: #22372c;
-  --green-2: #2e4a3b;
-  --sand: #e7d9c0;
+  --paper: #f8f2e7;
+  --paper-2: #f1e7d4;
+  --ink: #241e5c;
+  --muted: #625d86;
+  --line: #e2d7c2;
+  --red: #f35b04;
+  --red-deep: #c94a03;
+  --green: #3d348b;
+  --green-2: #7678ed;
+  --sand: #f6dfa0;
+  --amber: #f7b801;
+  --orange: #f18701;
 }
 
 @theme inline {
@@ -24,6 +26,8 @@
   --color-green: var(--green);
   --color-green-2: var(--green-2);
   --color-sand: var(--sand);
+  --color-amber: var(--amber);
+  --color-orange: var(--orange);
   --font-serif: var(--font-fraunces);
   --font-sans: var(--font-dm-sans);
 }
@@ -132,13 +136,13 @@ body::after {
   color: var(--paper);
 }
 .btn-red::before {
-  background: var(--ink);
+  background: var(--green);
 }
 .btn-ghost {
   border: 1px solid currentColor;
 }
 .btn-ghost::before {
-  background: var(--ink);
+  background: var(--green);
 }
 .btn-ghost:hover {
   color: var(--paper);

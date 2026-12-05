@@ -76,7 +76,7 @@ export default function Steps() {
   );
 
   return (
-    <section ref={root} id="work" className="relative bg-ink text-paper">
+    <section ref={root} id="work" className="relative bg-green text-paper">
       <div className="s-pin relative overflow-hidden py-[clamp(88px,10vw,120px)] lg:flex lg:h-[100svh] lg:flex-col lg:justify-center lg:py-0">
         <div className="s-track flex flex-col gap-14 px-[clamp(20px,4vw,56px)] lg:w-max lg:flex-row lg:items-stretch lg:gap-8 lg:pl-[max(clamp(20px,4vw,56px),calc((100vw-1360px)/2+56px))] lg:pr-[10vw]">
           <div className="flex shrink-0 flex-col justify-between lg:w-[min(38vw,520px)] lg:py-6">
@@ -101,7 +101,7 @@ export default function Steps() {
           {steps.map((s) => (
             <article
               key={s.n}
-              className="group grid shrink-0 overflow-hidden rounded-[24px] bg-[#25211b] lg:h-[min(72svh,640px)] lg:w-[min(64vw,880px)] lg:grid-cols-2"
+              className="group grid shrink-0 overflow-hidden rounded-[24px] bg-[#4a40a3] lg:h-[min(72svh,640px)] lg:w-[min(64vw,880px)] lg:grid-cols-2"
             >
               <div className="relative aspect-[4/3] overflow-hidden lg:aspect-auto">
                 <div className="s-card-img absolute inset-[-12%]">

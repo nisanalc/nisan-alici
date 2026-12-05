@@ -6,7 +6,7 @@ import { CALENDLY, SOCIAL } from "@/lib/site";
 export default function Footer() {
   const socials = Object.entries(SOCIAL).filter(([, url]) => url);
   return (
-    <footer className="relative overflow-hidden bg-ink pt-24 pb-8 text-paper">
+    <footer className="relative overflow-hidden bg-green pt-24 pb-8 text-paper">
       <div className="wrap">
         <div className="flex flex-col justify-between gap-10 md:flex-row md:items-end">
           <p className="serif max-w-[560px] text-[clamp(26px,2.6vw,36px)] font-[350] leading-[1.2]">
