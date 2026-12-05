@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "motion/react";
 import { CALENDLY, SOCIAL } from "@/lib/site";
 
 export default function Footer() {
@@ -26,18 +25,8 @@ export default function Footer() {
           </nav>
         </div>
 
-        <motion.p
-          initial={{ y: "40%", opacity: 0 }}
-          whileInView={{ y: "0%", opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
-          aria-hidden
-          className="serif mt-20 whitespace-nowrap text-center text-[clamp(64px,15.5vw,250px)] font-[300] leading-[0.8] tracking-[-0.045em] text-paper"
-        >
-          Nisan Alıcı<span className="text-red">.</span>
-        </motion.p>
 
-        <div className="mt-10 flex flex-col justify-between gap-3 border-t border-paper/10 pt-6 text-[13px] text-paper/45 md:flex-row">
+        <div className="mt-16 flex flex-col justify-between gap-3 border-t border-paper/10 pt-6 text-[13px] text-paper/45 md:flex-row">
           <p>© 2026 Dr Nisan Alıcı. Academic coaching, London &amp; online.</p>
         </div>
       </div>
