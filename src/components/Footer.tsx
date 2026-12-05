@@ -39,7 +39,6 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col justify-between gap-3 border-t border-paper/10 pt-6 text-[13px] text-paper/45 md:flex-row">
           <p>© 2026 Dr Nisan Alıcı. Academic coaching, London &amp; online.</p>
-          <p>Some photographs: Freepik.</p>
         </div>
       </div>
     </footer>
