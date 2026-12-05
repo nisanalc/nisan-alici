@@ -1,6 +1,6 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
-import Marquee from "@/components/Marquee";
+import Services from "@/components/Services";
 import Problem from "@/components/Problem";
 import Story from "@/components/Story";
 import Experience from "@/components/Experience";
@@ -17,7 +17,7 @@ export default function Home() {
       <Nav />
       <main id="main">
         <Hero />
-        <Marquee />
+        <Services />
         <Problem />
         <Story />
         <Experience />
