@@ -3,8 +3,8 @@ title: Nervous About Your First Conference as a PhD Student? What I Wish I’d K
 date: 2026-12-13
 excerpt: How I almost panicked myself out of a conference in my second year, and what I wish I had known back then.
 category: PhD life
-cover: /img/writing.jpg
-coverAlt: Nisan writing in a notebook at a café table with a cup of coffee
+cover: /img/blog/first-phd-conference-nerves-cover.jpg
+coverAlt: Empty classroom with tables, chairs and a tripod camera
 ---
 
 Conferences can be daunting, especially in the days leading up to them. By the time you go to your first few, you often don’t have much experience of how academic conferences work, and you don’t know what the expectations might be. I know, because I have been there. This is the story of how I almost panicked myself out of a conference in my second year, and what I wish I had known back then.
@@ -34,6 +34,8 @@ So if you are a PhD student preparing for a conference and you feel small and ou
 Whichever group you are in, you take away something useful. If you are lucky, people give you constructive feedback. But most of the time what you get is a chance to meet someone over a coffee break or at lunch, or because you sat next to someone with similar interests, who then introduces you to others. People in your field get to know what you work on, you may find collaborators, and you can reach out to others who work on similar topics. Sometimes a question makes you see your own research in a different way. And even in the worst case, you come home with a conference on your CV and a few new contacts.
 
 After every conference, I came home glad that I went. It is all practice. After a couple of them, you start feeling more relaxed, more confident and less afraid.
+
+![People at an academic conference](/img/blog/first-phd-conference-nerves-1.jpg)
 
 ### How to prepare for your first academic conference
 
