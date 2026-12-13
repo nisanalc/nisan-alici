@@ -73,7 +73,7 @@ export default function Contact() {
         </div>
 
         <Reveal className="lg:col-span-6 lg:col-start-7">
-          <div className="relative rounded-[24px] bg-paper p-7 shadow-[0_30px_80px_-40px_rgba(61,52,139,.3)] md:p-12">
+          <div className="relative rounded-[24px] bg-paper p-7 shadow-[0_30px_80px_-40px_rgba(25,81,163,.3)] md:p-12">
             <AnimatePresence mode="wait">
               {status === "sent" ? (
                 <motion.div

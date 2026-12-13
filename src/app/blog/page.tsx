@@ -28,11 +28,11 @@ export default function BlogPage() {
 
         {/* publication header, Substack-style */}
         <header className="wrap wrap-narrow text-center">
-          <div className="relative mx-auto h-20 w-20 overflow-hidden rounded-full ring-4 ring-paper shadow-[0_14px_40px_-18px_rgba(61,52,139,.6)]">
+          <div className="relative mx-auto h-20 w-20 overflow-hidden rounded-full ring-4 ring-paper shadow-[0_14px_40px_-18px_rgba(25,81,163,.6)]">
             <Image src="/img/writing.jpg" alt="Dr Nisan Alıcı" fill sizes="80px" className="object-cover object-[50%_25%]" priority />
           </div>
           <h1 className="serif mt-6 text-[clamp(38px,5vw,64px)] font-[380] leading-[1.02] tracking-[-0.02em]">
-            Notes from the <span className="serif-i text-red">academic road</span>
+            Notes on Academic Life <span className="serif-i text-red">Abroad</span>
           </h1>
           <p className="mx-auto mt-4 max-w-[520px] text-[17px] leading-[1.65] text-ink/70">
             Honest, practical posts about academic life abroad, for international graduate students and early-career
@@ -51,7 +51,7 @@ export default function BlogPage() {
           {featured && (
             <Reveal>
               <Link href={`/blog/${featured.slug}`} className="group grid items-center gap-8 md:grid-cols-[1.15fr_1fr] md:gap-12">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-[20px] shadow-[0_30px_70px_-40px_rgba(61,52,139,.55)]">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-[20px] shadow-[0_30px_70px_-40px_rgba(25,81,163,.55)]">
                   <Image
                     src={featured.cover}
                     alt={featured.coverAlt}

@@ -60,7 +60,13 @@ const services: Service[] = [
     title: "Early-career paths",
     desc: "Postdocs, permanent posts and what comes next, inside or outside academia.",
     note: "There is more than one good path. Let’s map yours.",
-    ticks: ["Options laid out clearly", "Your next concrete step"],
+    ticks: ["A realistic read on your options", "A CV and application that fit the role"],
+  },
+  {
+    title: "Master’s and PhD applications",
+    desc: "Turning your interests into a clear, confident application, wherever you apply.",
+    note: "You don’t need to have it all figured out yet. We’ll find the programmes, the supervisors and the story that fit you.",
+    ticks: ["A shortlist of programmes and supervisors", "A research proposal with direction"],
   },
 ];
 
@@ -99,14 +105,14 @@ function Notebook({ active }: { active: number }) {
   return (
     <div className="relative mx-auto w-full max-w-[460px]" style={{ perspective: 1600 }}>
       {/* stacked pages behind */}
-      <div className="absolute inset-0 translate-x-3 translate-y-3 rotate-[2deg] rounded-[18px] bg-paper-2 shadow-[0_20px_60px_-30px_rgba(61,52,139,.45)]" />
-      <div className="absolute inset-0 translate-x-1.5 translate-y-1.5 rotate-1 rounded-[18px] bg-[#fbf7ef]" />
+      <div className="absolute inset-0 translate-x-3 translate-y-3 rotate-[2deg] rounded-[18px] bg-paper-2 shadow-[0_20px_60px_-30px_rgba(25,81,163,.45)]" />
+      <div className="absolute inset-0 translate-x-1.5 translate-y-1.5 rotate-1 rounded-[18px] bg-[#f8fafc]" />
 
-      <div className="notebook relative aspect-[4/5] overflow-hidden rounded-[18px] bg-[#fffdf8] shadow-[0_30px_80px_-35px_rgba(61,52,139,.55)]">
+      <div className="notebook relative aspect-[4/5] overflow-hidden rounded-[18px] bg-[#ffffff] shadow-[0_30px_80px_-35px_rgba(25,81,163,.55)]">
         {/* spiral */}
         <div className="absolute left-0 top-0 z-20 flex h-full w-9 flex-col justify-evenly py-6" aria-hidden>
           {Array.from({ length: 12 }).map((_, k) => (
-            <span key={k} className="ml-3 h-3 w-3 rounded-full bg-paper-2 shadow-[inset_0_1px_2px_rgba(36,30,92,.35)]" />
+            <span key={k} className="ml-3 h-3 w-3 rounded-full bg-paper-2 shadow-[inset_0_1px_2px_rgba(19,37,77,.35)]" />
           ))}
         </div>
         <div className="absolute inset-y-0 left-12 z-10 w-px bg-red/35" aria-hidden />
@@ -114,7 +120,7 @@ function Notebook({ active }: { active: number }) {
         <AnimatePresence mode="popLayout" initial={false}>
           <motion.div
             key={active}
-            className="notebook-lines absolute inset-0 bg-[#fffdf8] pl-[4.25rem] pr-8 pt-10 pb-8"
+            className="notebook-lines absolute inset-0 bg-[#ffffff] pl-[4.25rem] pr-8 pt-10 pb-8"
             style={{ transformOrigin: "left center", backfaceVisibility: "hidden" }}
             initial={reduce ? { opacity: 0 } : { rotateY: 75, opacity: 0 }}
             animate={reduce ? { opacity: 1 } : { rotateY: 0, opacity: 1 }}
@@ -168,6 +174,11 @@ export default function Services() {
             className="serif text-[clamp(38px,4.6vw,68px)] font-[350] leading-[1.02] tracking-[-0.02em]"
             lines={[<>Wherever you are stuck,</>, <span key="b" className="serif-i text-red">we start there.</span>]}
           />
+          <Reveal>
+            <p className="mt-6 max-w-[520px] text-[18px] leading-[1.6] text-ink/75">
+              For international graduate students and early-career researchers.
+            </p>
+          </Reveal>
         </div>
 
         <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-12 lg:gap-16">

@@ -11,17 +11,19 @@ import MobileMore from "./MobileMore";
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 // Places from the About text. Istanbul is home, London is now; the middle
-// order follows the wording on the original site.
+// order confirmed by Nisan (2026-12).
 const stops = [
   { name: "Istanbul", x: 60, y: 120 },
-  { name: "Spain", x: 300, y: 60 },
-  { name: "Belgium", x: 540, y: 140 },
-  { name: "Belfast", x: 780, y: 50 },
+  { name: "Ankara", x: 220, y: 60 },
+  { name: "Madrid", x: 380, y: 140 },
+  { name: "Brussels", x: 540, y: 50 },
+  { name: "Belfast", x: 700, y: 130 },
+  { name: "Nottingham", x: 860, y: 60 },
   { name: "London", x: 1020, y: 120 },
 ];
 
 const pathD =
-  "M60,120 C150,120 200,60 300,60 S440,140 540,140 S680,50 780,50 S940,120 1020,120";
+  "M60,120 C120,120 160,60 220,60 S320,140 380,140 S480,50 540,50 S640,130 700,130 S800,60 860,60 S960,120 1020,120";
 
 export default function Story() {
   const root = useRef<HTMLElement>(null);
@@ -123,8 +125,8 @@ export default function Story() {
           ))}
         </ol>
         <div className="hidden md:block">
-          <svg viewBox="0 0 1080 190" className="w-full" role="img" aria-label="Istanbul, Spain, Belgium, Belfast, London">
-            <path d={pathD} fill="none" stroke="rgba(244,237,226,.15)" strokeWidth="1.5" strokeDasharray="4 8" />
+          <svg viewBox="0 0 1080 190" className="w-full" role="img" aria-label={stops.map((s) => s.name).join(", ")}>
+            <path d={pathD} fill="none" stroke="rgba(238,243,249,.15)" strokeWidth="1.5" strokeDasharray="4 8" />
             <path className="route" d={pathD} fill="none" stroke="var(--red)" strokeWidth="3" strokeLinecap="round" />
             {stops.map((s, i) => (
               <g key={s.name} className="stop">
@@ -140,7 +142,7 @@ export default function Story() {
                   y={s.y < 100 ? s.y - 22 : s.y + 38}
                   textAnchor="middle"
                   className="fill-paper"
-                  style={{ fontFamily: "var(--font-fraunces)", fontSize: 24, fontStyle: i === 0 || i === stops.length - 1 ? "italic" : "normal" }}
+                  style={{ fontFamily: "var(--font-fraunces)", fontSize: 22, fontStyle: i === 0 || i === stops.length - 1 ? "italic" : "normal" }}
                 >
                   {s.name}
                 </text>

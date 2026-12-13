@@ -30,7 +30,7 @@ const items = [
   },
   {
     big: <span className="serif-i">Award-winning</span>,
-    text: "Routledge monograph, alongside journal articles, book chapters, and policy reports",
+    text: "Routledge monograph, winner of the 2026 Serbest Best Book Award, alongside journal articles, book chapters, and policy reports",
   },
   {
     big: <>International</>,

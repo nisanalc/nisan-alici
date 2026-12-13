@@ -44,7 +44,7 @@ export default function Belief() {
             sizes="100vw"
             className="b-img object-cover"
           />
-          <div className="b-shade absolute inset-0 bg-gradient-to-t from-[#1f1950]/90 via-[#1f1950]/55 to-[#1f1950]/30" />
+          <div className="b-shade absolute inset-0 bg-gradient-to-t from-[#0f2d63]/90 via-[#0f2d63]/55 to-[#0f2d63]/30" />
         </div>
 
         <div className="wrap relative flex h-full flex-col justify-end pb-[12vh] text-paper">

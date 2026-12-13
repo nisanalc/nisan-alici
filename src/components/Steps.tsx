@@ -103,7 +103,7 @@ export default function Steps() {
           {steps.map((s) => (
             <article
               key={s.n}
-              className="group grid shrink-0 overflow-hidden rounded-[24px] bg-[#4a40a3] lg:h-[min(72svh,640px)] lg:w-[min(64vw,880px)] lg:grid-cols-2"
+              className="group grid shrink-0 overflow-hidden rounded-[24px] bg-[#2563b8] lg:h-[min(72svh,640px)] lg:w-[min(64vw,880px)] lg:grid-cols-2"
             >
               <div className="relative aspect-[4/3] overflow-hidden lg:aspect-auto">
                 <div className="s-card-img absolute inset-[-12%]">
