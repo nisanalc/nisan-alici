@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ShareButtons from "@/components/ShareButtons";
-import { BOOK_PATH, SITE_URL, SOCIAL } from "@/lib/site";
+import { BOOK_PATH, SITE_URL } from "@/lib/site";
 import { formatDate, getPost, getPosts, renderMarkdown } from "@/lib/blog";
 
 // Every post is prerendered at build time, so a blocking navigation is fine.
@@ -42,7 +42,6 @@ export default async function PostPage(props: PageProps<"/blog/[slug]">) {
   const more = getPosts()
     .filter((p) => p.slug !== post.slug)
     .slice(0, 3);
-  const substack = SOCIAL.substack && SOCIAL.substack !== "#" ? SOCIAL.substack : "";
 
   return (
     <>
@@ -102,16 +101,10 @@ export default async function PostPage(props: PageProps<"/blog/[slug]">) {
               Honest, practical posts about academic life abroad.
             </p>
             <p className="mx-auto mt-3 max-w-[460px] text-[15px] leading-[1.6] text-ink/65">
-              New posts arrive in your inbox. And if you&rsquo;d like to talk through your own situation, a discovery
-              call is free.
+              If you&rsquo;d like to talk through your own situation, a discovery call is free.
             </p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
-              {substack && (
-                <a href={substack} target="_blank" rel="noopener" className="btn btn-red">
-                  Subscribe on Substack
-                </a>
-              )}
-              <a href={BOOK_PATH} className="btn btn-ghost">
+              <a href={BOOK_PATH} className="btn btn-red">
                 Book a free call <span className="arrow">→</span>
               </a>
             </div>

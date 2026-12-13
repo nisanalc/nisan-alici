@@ -8,17 +8,8 @@ function LinkedInIcon() {
   );
 }
 
-function SubstackIcon() {
-  return (
-    <svg viewBox="0 0 24 24" className="h-[17px] w-[17px]" fill="currentColor" aria-hidden>
-      <path d="M21 5.4H3V3h18v2.4Zm-18 2.3h18v2.4H3V7.7ZM3 12.3h18V21l-9-5.03L3 21v-8.7Z" />
-    </svg>
-  );
-}
-
 const socialItems = [
   { key: "linkedin", label: "LinkedIn", href: SOCIAL.linkedin, Icon: LinkedInIcon },
-  { key: "substack", label: "Substack", href: SOCIAL.substack, Icon: SubstackIcon },
 ].filter((s) => s.href);
 
 export default function Footer() {

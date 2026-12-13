@@ -4,7 +4,6 @@ import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import { Reveal } from "@/components/Reveal";
-import { SOCIAL } from "@/lib/site";
 import { formatDate, getPosts } from "@/lib/blog";
 
 export const metadata: Metadata = {
@@ -38,11 +37,6 @@ export default function BlogPage() {
             Honest, practical posts about academic life abroad, for international graduate students and early-career
             researchers.
           </p>
-          {SOCIAL.substack && SOCIAL.substack !== "#" && (
-            <a href={SOCIAL.substack} target="_blank" rel="noopener" className="btn btn-red mt-7">
-              Subscribe on Substack <span className="arrow">→</span>
-            </a>
-          )}
         </header>
 
         <div className="wrap wrap-mid mt-16">

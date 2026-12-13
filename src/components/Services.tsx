@@ -45,12 +45,6 @@ const services: Service[] = [
     ticks: ["A talk with a clear arc", "Answers for the hard questions"],
   },
   {
-    title: "Teaching",
-    desc: "Finding your feet in the seminar room and lecture hall.",
-    note: "Good teaching starts with being yourself in front of the room.",
-    ticks: ["Session plans that breathe", "Confidence with new cohorts"],
-  },
-  {
     title: "Networking",
     desc: "Building real relationships in a system that rarely explains its rules.",
     note: "Networking is just finding your people. Small, genuine steps count.",
