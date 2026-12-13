@@ -19,7 +19,9 @@ Turkish, in plain words, never assume she knows git or code, and never show her 
   rules are in `src/lib/blog.ts` and in the skill.
 - Images go in `public/img/blog/`.
 - The site blog is for academic posts only (academic life abroad, PhD, research, careers).
-  Personal writing lives on her Substack, which is deliberately NOT linked anywhere on the site.
+  Personal writing lives on her Substack. Nisan decided (Dec 2026) to link it only once, in the intro
+  sentence at the top of /blog (`src/app/blog/page.tsx`). Do not add Substack links anywhere else, and no
+  "first published on Substack" notes in posts.
 
 ## Booking
 - Free discovery calls: use the `/rezervasyon` skill. Nisan may set or change `GOOGLE_BOOKING_URL`

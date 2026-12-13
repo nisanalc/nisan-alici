@@ -35,7 +35,11 @@ export default function BlogPage() {
           </h1>
           <p className="mx-auto mt-4 max-w-[520px] text-[17px] leading-[1.65] text-ink/70">
             Honest, practical posts about academic life abroad, for international graduate students and early-career
-            researchers. I also write on Substack at nisanalici.substack.com.
+            researchers. I also write on Substack at{" "}
+            <a href="https://nisanalici.substack.com" target="_blank" rel="noopener noreferrer" className="underline">
+              nisanalici.substack.com
+            </a>
+            .
           </p>
         </header>
 
