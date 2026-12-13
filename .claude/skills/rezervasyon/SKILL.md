@@ -5,6 +5,12 @@ description: Set up or change Nisan's free discovery-call booking (Google Calend
 
 # Booking setup (Google Calendar appointment schedule → /book)
 
+> **Current setup (Dec 2026):** Nisan uses **Cal.com** (event "Free discovery call",
+> https://cal.com/nisan-alici/free-discovery-call), set as `GOOGLE_BOOKING_URL`. Hours, duration and
+> calendar sync are changed in Cal.com (app.cal.com → Event Types / Availability), not on the site.
+> Note: Cal.com's "Events" page is for one-off RSVP events; bookable calls live under "Event Types".
+> The Google steps below apply only if she switches back.
+
 Talk to Nisan in Turkish. You cannot click inside her Google account from the terminal: guide her one
 step at a time, wait for her to say she has done each step, and help if her screen looks different
 (Google's menus are sometimes in English, sometimes in Turkish: give both names).

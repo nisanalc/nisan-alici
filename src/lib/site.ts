@@ -6,7 +6,8 @@ export const SITE_URL = "https://nisanalici.com";
 // booking page link here (Google Calendar → the schedule → Share → "Booking page link",
 // e.g. https://calendar.app.google/xxxx or https://calendar.google.com/calendar/appointments/schedules/xxxx).
 // While empty, /book shows a short "request a call" form instead (Netlify Forms).
-export const GOOGLE_BOOKING_URL = "";
+// Now a Cal.com booking link (Dec 2026); any embeddable booking page URL works here.
+export const GOOGLE_BOOKING_URL = "https://cal.com/nisan-alici/free-discovery-call";
 
 export const BOOK_PATH = "/book";
 
