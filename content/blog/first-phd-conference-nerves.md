@@ -7,6 +7,8 @@ cover: /img/blog/first-phd-conference-nerves-cover.jpg
 coverAlt: Empty classroom with tables, chairs and a tripod camera
 ---
 
+*Cover photo by rawkkim on Unsplash*
+
 Conferences can be daunting, especially in the days leading up to them. By the time you go to your first few, you often don’t have much experience of how academic conferences work, and you don’t know what the expectations might be. I know, because I have been there. This is the story of how I almost panicked myself out of a conference in my second year, and what I wish I had known back then.
 
 ### The deadline that made me panic
@@ -36,6 +38,8 @@ Whichever group you are in, you take away something useful. If you are lucky, pe
 After every conference, I came home glad that I went. It is all practice. After a couple of them, you start feeling more relaxed, more confident and less afraid.
 
 ![People at an academic conference](/img/blog/first-phd-conference-nerves-1.jpg)
+
+*Photo by Jakob Dalbjörn on Unsplash*
 
 ### How to prepare for your first academic conference
 
