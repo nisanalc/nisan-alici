@@ -21,12 +21,16 @@ Turkish, in plain words, never assume she knows git or code, and never show her 
 - The site blog is for academic posts only (academic life abroad, PhD, research, careers).
   Personal writing lives on her Substack, which is deliberately NOT linked anywhere on the site.
 
+## Booking
+- Free discovery calls: use the `/rezervasyon` skill. Nisan may set or change `GOOGLE_BOOKING_URL`
+  in `src/lib/site.ts` herself; nothing else on the booking page.
+
 ## What Nisan may change on her own
 - Blog posts and their images: yes, freely.
 - Small text fixes elsewhere (a sentence, a typo, a date): yes, keep the existing wording style and
   never change layout, colours, fonts, animations or components. Text lives in `src/components/*.tsx`
   and `src/lib/site.ts`.
-- Anything about design, layout, new sections, booking, forms, DNS or Netlify settings: do not do
+- Anything about design, layout, new sections, the booking page itself, forms, DNS or Netlify settings: do not do
   it. Tell her kindly that this is one for Volkan, and write a short note she can send him.
 
 ## Before every push
