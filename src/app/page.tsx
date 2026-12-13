@@ -8,6 +8,7 @@ import Belief from "@/components/Belief";
 import Testimonial from "@/components/Testimonial";
 import Steps from "@/components/Steps";
 import About from "@/components/About";
+import FromTheBlog from "@/components/FromTheBlog";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -25,6 +26,7 @@ export default function Home() {
         <Testimonial />
         <Steps />
         <About />
+        <FromTheBlog />
         <Contact />
       </main>
       <Footer />
