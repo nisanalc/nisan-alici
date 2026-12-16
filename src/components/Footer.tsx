@@ -67,6 +67,9 @@ export default function Footer() {
 
         <div className="mt-20 flex flex-col justify-between gap-3 border-t border-paper/10 pt-6 text-[13px] text-paper/45 md:flex-row">
           <p>© 2026 Dr Nisan Alıcı. Academic coaching, London &amp; online.</p>
+          <a href="/privacy" className="u-link hover:text-paper">
+            Privacy notice
+          </a>
         </div>
       </div>
     </footer>
